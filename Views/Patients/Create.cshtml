@@ -1,0 +1,33 @@
+﻿@model HospitalManagementSystem.Models.Patient
+
+@{
+    ViewBag.Title = "Create Patient";
+}
+
+<h2>Add Patient</h2>
+
+@using (Html.BeginForm())
+{
+    <p>Name</p>
+    @Html.TextBoxFor(m => m.Name)
+
+    <p>Age</p>
+    @Html.TextBoxFor(m => m.Age)
+
+    <p>Gender</p>
+    @Html.TextBoxFor(m => m.Gender)
+
+    <p>Contact Number</p>
+    @Html.TextBoxFor(m => m.ContactNumber)
+
+    <p>Address</p>
+    @Html.TextBoxFor(m => m.Address)
+
+    <p>Medical History</p>
+    @Html.TextBoxFor(m => m.MedicalHistory)
+
+    <br />
+    <br />
+
+    <input type="submit" value="Save Patient" />
+}

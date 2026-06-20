@@ -1,0 +1,30 @@
+﻿@model IEnumerable<HospitalManagementSystem.Models.Patient>
+
+@{
+    ViewBag.Title = "Patients";
+}
+
+<h2>Patients List</h2>
+
+<p>
+    @Html.ActionLink("Add New Patient", "Create")
+</p>
+
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Contact</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Age</td>
+            <td>@item.Gender</td>
+            <td>@item.ContactNumber</td>
+        </tr>
+    }
+</table>
